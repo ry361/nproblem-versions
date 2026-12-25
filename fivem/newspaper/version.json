@@ -1,0 +1,44 @@
+{
+  "qb": {
+    "newspaper": {
+      "version": "2.0.0",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        {
+          "text": "Initial release of version 2."
+        }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "qbox": {
+    "newspaper": {
+      "version": "2.0.0",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        {
+          "text": "Initial release of version 2."
+        }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "esx": {
+    "newspaper": {
+      "version": "2.0.0",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        {
+          "text": "Initial release of version 2."
+        }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  }
+}
