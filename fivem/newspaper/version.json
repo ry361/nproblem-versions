@@ -1,12 +1,12 @@
 {
   "qb": {
     "newspaper": {
-      "version": "2.0.0",
+      "version": "1.0.0",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
         {
-          "text": "Initial release of version 2."
+          "text": "Initial release."
         }
       ],
       "missingFeatures": [],
@@ -15,12 +15,12 @@
   },
   "qbox": {
     "newspaper": {
-      "version": "2.0.0",
+      "version": "1.0.0",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
         {
-          "text": "Initial release of version 2."
+          "text": "Initial release."
         }
       ],
       "missingFeatures": [],
@@ -29,12 +29,12 @@
   },
   "esx": {
     "newspaper": {
-      "version": "2.0.0",
+      "version": "1.0.0",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
         {
-          "text": "Initial release of version 2."
+          "text": "Initial release."
         }
       ],
       "missingFeatures": [],
